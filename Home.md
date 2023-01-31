@@ -42,6 +42,6 @@ $`tmp`
 
 side eg  
 rowsums = apply(x,1,sum)  
-colsum = apply(x,2,sum)
-rowmean = apply(x,1,mean)
+colsum = apply(x,2,sum)  
+rowmean = apply(x,1,mean)  
 colmean = apply(x,2,mean)
