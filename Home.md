@@ -45,3 +45,23 @@ rowsums = apply(x,1,sum)
 colsum = apply(x,2,sum)  
 rowmean = apply(x,1,mean)  
 colmean = apply(x,2,mean)
+
+
+# generat random numbers
+
+d for density  
+r for random num  
+p for cumulative distribution  
+q for quantile function  
+
+exp 指数分布  
+f:f distibution  
+gamma:gamma distibution  
+geom:geom distibution  
+hyper: hyper distibution  
+logis: logistic distibution  
+multinom: mutinormal distibution  
+nbinom: negative binormal distibution  
+pois: poisson distibution  
+t: t distibution  
+chisq: chi square
